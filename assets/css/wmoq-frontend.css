@@ -1,0 +1,220 @@
+/* Max Order Quantity for WooCommerce - front-end styles */
+        /* Warm Opportunity Input Highlight (Not Red Error) */
+        input.variation-qty-input.cgm-input-opportunity,
+        input.qty.cgm-input-opportunity {
+            border: 2px solid #0f766e !important;
+            background-color: #f0fdfa !important;
+            color: #115e59 !important;
+            box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16) !important;
+            outline: none !important;
+        }
+
+        /* Amber Notice Input Highlight for Qty = 0 */
+        input.variation-qty-input.cgm-input-zero,
+        input.qty.cgm-input-zero {
+            border: 2px solid #d97706 !important;
+            background-color: #fffbeb !important;
+            color: #92400e !important;
+            box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.16) !important;
+            outline: none !important;
+        }
+
+        /* Ensure WPC Smart Quick View (#woosq-popup) displays wholesale card & inputs cleanly without clipping */
+        #woosq-popup .cgm-qty-opportunity-notice,
+        .woosq-popup .cgm-qty-opportunity-notice {
+            width: 100%;
+            clear: both;
+            margin-top: 10px;
+            box-sizing: border-box;
+        }
+        #woosq-popup .cgm-ws-lead-form input,
+        .woosq-popup .cgm-ws-lead-form input {
+            min-height: 34px !important;
+        }
+
+        /* Wholesale Opportunity Card (Warm Teal/Emerald - Never Red) */
+        .cgm-qty-opportunity-notice {
+            display: block;
+            background: #f0fdfa;
+            border: 1.5px solid #0f766e;
+            border-left: 4px solid #0f766e;
+            border-radius: 6px;
+            padding: 10px 12px;
+            color: #134e4a;
+            font-size: 12.5px;
+            font-weight: 500;
+            line-height: 1.45;
+            margin-top: 8px;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        .woocommerce-variation-add-to-cart > .cgm-qty-opportunity-notice,
+        form.cart > .cgm-qty-opportunity-notice {
+            flex-basis: 100%;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .cgm-qty-opportunity-notice a {
+            color: #0f766e !important;
+            text-decoration: underline !important;
+            font-weight: 700 !important;
+            display: inline-block;
+        }
+
+        .cgm-qty-opportunity-notice a:hover {
+            color: #115e59 !important;
+        }
+
+        .cgm-ws-lead-form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+            align-items: center;
+        }
+
+        .cgm-ws-lead-form input {
+            flex: 1 1 130px;
+            min-width: 120px;
+            padding: 6px 9px !important;
+            border: 1px solid #99f6e4 !important;
+            border-radius: 4px !important;
+            font-size: 12px !important;
+            background: #ffffff !important;
+            color: #134e4a !important;
+            height: auto !important;
+            line-height: 1.3 !important;
+        }
+
+        .cgm-ws-lead-form input.cgm-ws-field-invalid {
+            border-color: #d97706 !important;
+            background: #fffbeb !important;
+            box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.18) !important;
+        }
+
+        .cgm-qty-opportunity-notice .cgm-ws-lead-form button.cgm-ws-lead-submit,
+        button.cgm-ws-lead-submit,
+        .cgm-ws-lead-submit {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            background: #0f766e !important;
+            background-color: #0f766e !important;
+            color: #ffffff !important;
+            -webkit-text-fill-color: #ffffff !important;
+            border: 1px solid #0f766e !important;
+            border-radius: 4px !important;
+            padding: 7px 14px !important;
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            text-transform: uppercase !important;
+            letter-spacing: 0.3px !important;
+            cursor: pointer !important;
+            white-space: nowrap !important;
+            line-height: 1.3 !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            min-height: 32px !important;
+        }
+
+        .cgm-qty-opportunity-notice .cgm-ws-lead-form button.cgm-ws-lead-submit:hover,
+        button.cgm-ws-lead-submit:hover,
+        .cgm-ws-lead-submit:hover {
+            background: #115e59 !important;
+            background-color: #115e59 !important;
+            color: #ffffff !important;
+        }
+
+        .cgm-qty-opportunity-notice .cgm-ws-lead-form button.cgm-ws-lead-submit.cgm-ws-hidden,
+        .cgm-ws-lead-submit.cgm-ws-hidden,
+        .cgm-ws-lead-submit[style*="display: none"] {
+            display: none !important;
+        }
+
+        .cgm-ws-lead-feedback {
+            width: 100%;
+            font-size: 12px;
+            font-weight: 600;
+            margin-top: 4px;
+            color: #0f766e;
+        }
+
+        /* Non-red gentle notice for Qty 0 */
+        .cgm-qty-zero-notice {
+            display: block;
+            background: #fffbeb;
+            border: 1px solid #d97706;
+            border-left: 4px solid #d97706;
+            border-radius: 4px;
+            padding: 6px 10px;
+            color: #92400e;
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.4;
+            margin-top: 6px;
+            text-align: left;
+        }
+
+        .cgm-btn-disabled,
+        a.cgm-btn-disabled,
+        button.cgm-btn-disabled,
+        .checkout-button.cgm-btn-disabled,
+        .wc-proceed-to-checkout a.cgm-btn-disabled {
+            opacity: 0.45 !important;
+            pointer-events: none !important;
+            cursor: not-allowed !important;
+            touch-action: none !important;
+        }
+
+        /* iOS Safari & Android Mobile Hardening:
+           - Prevents iOS Safari automatic viewport zoom on focus (requires font-size >= 16px on touch screens)
+           - Ensures full-width readable card layout inside narrow mobile variation tables & Quick View modals */
+        @media (max-width: 768px), (pointer: coarse) {
+            input.variation-qty-input,
+            input.qty,
+            .cgm-ws-lead-form input {
+                font-size: 16px !important;
+            }
+            .cgm-qty-opportunity-notice {
+                min-width: 220px;
+                width: 100%;
+                font-size: 13px;
+            }
+            .cgm-ws-lead-form {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .cgm-ws-lead-form input,
+            .cgm-ws-lead-submit {
+                width: 100% !important;
+                flex: 1 1 auto !important;
+                min-height: 40px !important;
+                box-sizing: border-box;
+            }
+            td.variation-quantity .cgm-qty-opportunity-notice,
+            td.product-quantity .cgm-qty-opportunity-notice {
+                min-width: 200px;
+            }
+            /* D-12: Prevent floating chat button from covering quantity and wholesale form fields on mobile */
+            body.wmoq-field-focused iframe[title*="chat" i],
+            body.wmoq-field-focused [id*="tawk" i],
+            body.wmoq-field-focused [class*="tawk" i],
+            body.wmoq-field-focused #hubspot-messages-iframe-container,
+            body.wmoq-field-focused .intercom-lightweight-app,
+            body.wmoq-field-focused .crisp-client,
+            body.wmoq-field-focused [class*="chat-widget" i],
+            body.wmoq-field-focused [id*="chat-widget" i],
+            body.wmoq-field-focused [class*="whatsapp" i] {
+                opacity: 0 !important;
+                pointer-events: none !important;
+                visibility: hidden !important;
+            }
+            .cgm-qty-opportunity-notice {
+                position: relative;
+                z-index: 9999;
+                margin-bottom: 72px;
+            }
+        }
+    
